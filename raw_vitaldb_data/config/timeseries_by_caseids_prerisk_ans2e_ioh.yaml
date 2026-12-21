@@ -1,0 +1,25 @@
+paths:
+
+  cases_csv_path: '/home/share/datasets/ioh/VitalDB/vitaldb_oridataset/webapi_dataset/cases.csv'
+
+  trks_csv_path: '/home/share/datasets/ioh/VitalDB/vitaldb_oridataset/webapi_dataset/trks.csv'
+
+  labs_csv_path: '/home/share/datasets/ioh/VitalDB/vitaldb_oridataset/webapi_dataset/labs.csv'
+
+  tids_folder_path: '/home/share/datasets/ioh/VitalDB/vitaldb_oridataset/webapi_dataset/tids'
+
+  ioh_dataset_csv_path: '/home/share/datasets/ioh/VitalDB/processed/timeseries_by_caseids_prerisk/ANS2E_IOH'
+
+data_analysis_paths:
+  analyze_sampling_points_within1min_log_path: '/home/share/ioh/..?./logs/analyze_sampling_points_within1min_log.txt'
+
+tname_selection:
+  Solar8000/ART_DBP: True
+  Solar8000/ART_MBP: True
+  Solar8000/ART_SBP: True
+  Solar8000/ETCO2: True
+  Solar8000/VENT_MAWP: True
+  Solar8000/HR: True
+
+parameters:
+  STIME: 2
